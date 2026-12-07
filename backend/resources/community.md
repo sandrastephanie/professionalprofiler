@@ -15,7 +15,7 @@ summary: Sandra mentors women in tech (Tech Women CPH, The Soulfuls), is a commu
 
 i keep the instagram presence for 15 second-hand shops consistent and engaging by coordinating around 20 volunteer creators.
 
-## "From Prompts to Power" - webinar series
+## "From Chatting to Building" - webinar series
 *with TechWomen Denmark, starting january 2027*
 
 a webinar series teaching women in tech how to build with Claude Code.
