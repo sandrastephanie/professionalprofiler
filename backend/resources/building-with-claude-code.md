@@ -22,4 +22,4 @@ i'm not the type of PM who throws requirements over the fence. AI coding tools m
 Claude, Claude Code, Cursor and ChatGPT are a default part of my workflow: research, analysis, discovery, prototyping and technical exploration. i'm especially interested in where AI can make financial processes more proactive, instead of just automating the steps that already exist.
 
 ## teaching it
-i'm hosting "From Prompts to Power", a webinar series on Claude Code for women in tech with TechWomen Denmark, starting january 2027. see "Community & Mentoring".
+i'm hosting "From Chatting to Building", a webinar series on Claude Code for women in tech with TechWomen Denmark, starting january 2027. see "Community & Mentoring".
